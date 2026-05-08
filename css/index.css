@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 100vh;       /* Altura de toda la pantalla */
+    background-color: #121212;
+}
+
+.calculadora {
+    background-color: #000; /* fondo dela calcu*/
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+    width: 340px;
+    border: 1px solid #333;
+}
+
+h1 {
+    color: #555;
+    font-size: 0.8rem;
+    text-align: center;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.pantalla {
+    background: #111;
+    color: #ffd700;         /* texto dorado */
+    font-size: 2.5rem;
+    padding: 20px;
+    text-align: right;      /* numeros a la derecha */
+    margin-bottom: 20px;
+    border-radius: 10px;
+    min-height: 90px;
+    word-wrap: break-word;  /* para que mis numeros largos no se salgan */
+    border: 1px solid #222;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas iguales */
+    gap: 12px;
+}
+
+button {
+    padding: 20px;
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background-color: #222;
+    color: white;
+    transition: all 0.3s ease; /* el cambio de color  */
+}
+
+/* hover doradito  */
+button:hover {
+    background-color: #ffd700; /* fondo */
+    color: #000;               /* texto negrito  */
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5); /*lo chevere el brillo  */
+    transform: translateY(-3px); /* que tenga interaccion   */
+}
+
+/* borrar  */
+.btn-clear:hover {
+    background-color: #ff4444;
+    box-shadow: 0 0 15px rgba(255, 68, 68, 0.5);
+}
+
+button:active {
+    transform: scale(0.95); /* mas interracion */
+}
+
+/* todo los comentarios son para verlos despues tal vez sirvan de algo en proyectos posteriores no todos memorizamos todo la practica 
+es la hace memorizar escribo esto para que no me desanime si es que no se todo es parte del proceso aprender  */
